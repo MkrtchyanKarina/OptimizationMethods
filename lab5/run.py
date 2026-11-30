@@ -53,6 +53,7 @@ if __name__ == "__main__":
     ap.add_argument("--mode", choices=("hybrid", "de", "sa"), default="hybrid",
                     help="метод: гибрид DE + SA, чистая DE или чистый отжиг")
     ap.add_argument("--runs", type=int, default=1, help="число запусков с зёрнами seed..seed+runs-1")
+    ap.add_argument("--output", help="сохранить результаты всех запусков в JSON")
     a = ap.parse_args()
     tf = get_function(a.func)
 
@@ -62,6 +63,10 @@ if __name__ == "__main__":
         rows.append(out)
         print(f"seed={s:<3} x* = ({out['x1']:.6f}, {out['x2']:.6f})  f(x*) = {out['f']:.10g}  "
               f"NFE = {out['nfe']}  время = {out['time_s']:.4f} с  {'успех' if out['success'] else ''}")
+    if a.output:
+        with open(a.output, "w", encoding="utf-8") as file:
+            json.dump({"mode": a.mode, "max_nfe": a.nfe, "runs": rows}, file,
+                      ensure_ascii=False, indent=2)
     if a.runs == 1:
         print("JSON:", json.dumps(rows[0], ensure_ascii=False))
     else:
