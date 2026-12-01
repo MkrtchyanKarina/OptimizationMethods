@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="595"><rect width="100%" height="100%" fill="white"/>
+<polyline points="400,80 400,124" fill="none" stroke="#25354a"/>
+<polygon points="400,124 396.5202757271102,116.79642318117858 403.4797242728898,116.79642318117858" fill="#25354a" stroke="#25354a"/>
+<polyline points="400,174 400,218" fill="none" stroke="#25354a"/>
+<polygon points="400,218 396.5202757271102,210.7964231811786 403.4797242728898,210.7964231811786" fill="#25354a" stroke="#25354a"/>
+<polyline points="400,268 400,312" fill="none" stroke="#25354a"/>
+<polygon points="400,312 396.5202757271102,304.79642318117857 403.4797242728898,304.79642318117857" fill="#25354a" stroke="#25354a"/>
+<polyline points="400,362 400,406" fill="none" stroke="#25354a"/>
+<polygon points="400,406 396.5202757271102,398.79642318117857 403.4797242728898,398.79642318117857" fill="#25354a" stroke="#25354a"/>
+<text x="425.0" y="373.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Да</text>
+<polyline points="400,456 400,500" fill="none" stroke="#25354a"/>
+<polygon points="400,500 396.5202757271102,492.79642318117857 403.4797242728898,492.79642318117857" fill="#25354a" stroke="#25354a"/>
+<polyline points="542,337 613,337" fill="none" stroke="#25354a"/>
+<polygon points="613,337 605.7964231811786,340.4797242728898 605.7964231811786,333.5202757271102" fill="#25354a" stroke="#25354a"/>
+<text x="577.5" y="326.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Нет</text>
+<polyline points="755,312 755,243 542,243" fill="none" stroke="#25354a"/>
+<polygon points="542,243 549.2035768188214,239.52027572711015 549.2035768188214,246.47972427288985" fill="#25354a" stroke="#25354a"/>
+<rect x="258" y="30" width="284" height="50" rx="25" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="55.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Начало</text>
+<polygon points="276,124 542,124 524,174 258,174" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="149.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Интервал, L, точность, лимит</text>
+<polygon points="258,218 542,218 542,268 258,268" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="243.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Обновить оценки зазора</text>
+<polygon points="258,337 400,312 542,337 400,362" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="337.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Пора завершить?</text>
+<polygon points="276,406 542,406 524,456 258,456" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="431.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Вернуть партию и статус</text>
+<rect x="258" y="500" width="284" height="50" rx="25" fill="#eef5ff" stroke="#25354a"/>
+<text x="400" y="525.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Конец</text>
+<polygon points="613,312 897,312 897,362 613,362" fill="#eef5ff" stroke="#25354a"/>
+<text x="755" y="337.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Разбить лучший интервал</text>
+</svg>
