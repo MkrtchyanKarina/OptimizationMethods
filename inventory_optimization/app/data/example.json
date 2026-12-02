@@ -1,0 +1,11 @@
+{
+  "capacity": 12,
+  "min_order": 2,
+  "setup": 32,
+  "holding": 2,
+  "shortage": 3,
+  "scenarios": [
+    {"rate": 4, "lead": 1, "prob": 0.75},
+    {"rate": 4, "lead": 2, "prob": 0.25}
+  ]
+}
