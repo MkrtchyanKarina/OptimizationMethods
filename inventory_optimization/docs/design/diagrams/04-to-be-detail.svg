@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="435"><rect width="100%" height="100%" fill="white"/>
+<polyline points="180,95 180,170" fill="none" stroke="#25354a"/>
+<polygon points="180,170 176.52027572711015,162.7964231811786 183.47972427288985,162.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="205.0" y="121.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Правила</text>
+<polyline points="180,295 180,220" fill="none" stroke="#25354a"/>
+<polygon points="180,220 183.47972427288985,227.2035768188214 176.52027572711015,227.2035768188214" fill="#25354a" stroke="#25354a"/>
+<text x="205.0" y="246.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">CLI Python</text>
+<polyline points="500,95 500,170" fill="none" stroke="#25354a"/>
+<polygon points="500,170 496.5202757271102,162.7964231811786 503.4797242728898,162.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="121.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Правила</text>
+<polyline points="500,295 500,220" fill="none" stroke="#25354a"/>
+<polygon points="500,220 503.4797242728898,227.2035768188214 496.5202757271102,227.2035768188214" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="246.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">CLI Python</text>
+<polyline points="820,95 820,170" fill="none" stroke="#25354a"/>
+<polygon points="820,170 816.5202757271102,162.7964231811786 823.4797242728898,162.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="845.0" y="121.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Правила</text>
+<polyline points="820,295 820,220" fill="none" stroke="#25354a"/>
+<polygon points="820,220 823.4797242728898,227.2035768188214 816.5202757271102,227.2035768188214" fill="#25354a" stroke="#25354a"/>
+<text x="845.0" y="246.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">CLI Python</text>
+<polyline points="322,195 358,195" fill="none" stroke="#25354a"/>
+<polygon points="358,195 350.79642318117857,198.47972427288985 350.79642318117857,191.52027572711015" fill="#25354a" stroke="#25354a"/>
+<polyline points="642,195 678,195" fill="none" stroke="#25354a"/>
+<polygon points="678,195 670.7964231811786,198.47972427288985 670.7964231811786,191.52027572711015" fill="#25354a" stroke="#25354a"/>
+<polyline points="10,195 38,195" fill="none" stroke="#25354a"/>
+<polygon points="38,195 30.796423181178586,198.47972427288985 30.796423181178586,191.52027572711015" fill="#25354a" stroke="#25354a"/>
+<polyline points="962,195 990,195" fill="none" stroke="#25354a"/>
+<polygon points="990,195 982.7964231811786,198.47972427288985 982.7964231811786,191.52027572711015" fill="#25354a" stroke="#25354a"/>
+<polygon points="38,170 322,170 322,220 38,220" fill="#eef5ff" stroke="#25354a"/>
+<text x="180" y="195.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">A1 Проверить исходный JSON</text>
+<polygon points="358,170 642,170 642,220 358,220" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="195.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">A2 Рассчитать варианты</text>
+<polygon points="678,170 962,170 962,220 678,220" fill="#eef5ff" stroke="#25354a"/>
+<text x="820" y="195.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">A3 Проверить и оформить отчёт</text>
+<polygon points="376,340 642,340 624,390 358,390" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="365.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Вход слева, выход справа</text>
+</svg>

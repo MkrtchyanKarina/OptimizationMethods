@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="451"><rect width="100%" height="100%" fill="white"/>
+<polyline points="500,85 500,142" fill="none" stroke="#25354a"/>
+<polygon points="500,142 496.5202757271102,134.7964231811786 503.4797242728898,134.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="102.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">План запуска / Python</text>
+<polyline points="500,192 500,249" fill="none" stroke="#25354a"/>
+<polygon points="500,249 496.5202757271102,241.7964231811786 503.4797242728898,241.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="209.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Вызов по ключу / Python</text>
+<polyline points="500,299 500,356" fill="none" stroke="#25354a"/>
+<polygon points="500,356 496.5202757271102,348.79642318117857 503.4797242728898,348.79642318117857" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="316.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">cost и weights / Python</text>
+<polygon points="358,35 642,35 642,85 358,85" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="60.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">CLI [cli.main]</text>
+<polygon points="358,142 642,142 642,192 358,192" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="167.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Оркестратор [cli.solve]</text>
+<polygon points="358,249 642,249 642,299 358,299" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="274.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Методы [methods.METHODS]</text>
+<polygon points="358,356 642,356 642,406 358,406" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="381.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">Модель [model.Problem]</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="665"><rect width="100%" height="100%" fill="white"/>
+<polyline points="500,85 500,142" fill="none" stroke="#25354a"/>
+<polygon points="500,142 496.5202757271102,134.7964231811786 503.4797242728898,134.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="102.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">затем</text>
+<polyline points="500,192 500,249" fill="none" stroke="#25354a"/>
+<polygon points="500,249 496.5202757271102,241.7964231811786 503.4797242728898,241.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="209.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">данные</text>
+<polyline points="500,299 500,356" fill="none" stroke="#25354a"/>
+<polygon points="500,356 496.5202757271102,348.79642318117857 503.4797242728898,348.79642318117857" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="316.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">модель</text>
+<polyline points="500,406 500,463" fill="none" stroke="#25354a"/>
+<polygon points="500,463 496.5202757271102,455.79642318117857 503.4797242728898,455.79642318117857" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="423.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">план</text>
+<polyline points="500,513 500,570" fill="none" stroke="#25354a"/>
+<polygon points="500,570 496.5202757271102,562.7964231811786 503.4797242728898,562.7964231811786" fill="#25354a" stroke="#25354a"/>
+<text x="525.0" y="530.5" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">отчёт</text>
+<polygon points="358,35 642,35 642,85 358,85" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="60.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">1. Пользователь → CLI: аргументы</text>
+<polygon points="376,142 642,142 624,192 358,192" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="167.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">2. CLI → ФС: прочитать UTF-8</text>
+<polygon points="358,249 642,249 642,299 358,299" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="274.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">3. CLI → Problem: from_json</text>
+<polygon points="358,356 642,356 642,406 358,406" fill="#eef5ff" stroke="#25354a"/>
+<polyline points="367,356 367,406" fill="none" stroke="#25354a"/>
+<polyline points="633,356 633,406" fill="none" stroke="#25354a"/>
+<text x="500" y="381.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">4. CLI → solve → METHODS: расчёт</text>
+<polygon points="358,463 642,463 642,513 358,513" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="488.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">5. solve → Problem: check, cost</text>
+<polygon points="376,570 642,570 624,620 358,620" fill="#eef5ff" stroke="#25354a"/>
+<text x="500" y="595.0" dominant-baseline="central" text-anchor="middle" font-family="Arial,sans-serif" font-size="15">6. CLI → ФС: сохранить runs</text>
+</svg>
