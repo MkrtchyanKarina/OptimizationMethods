@@ -385,6 +385,12 @@ def branch_contribution(branch):
     return branch_probability(branch) * branch_terminal(branch)
 
 
+def trade_commission(trade):
+    """Комиссия сделки в копейках; уже учтена в delta_cash."""
+    return sum(d * (BUY_COST[i] - PKG[i]) if d >= 0 else
+               -d * (PKG[i] - SELL_GAIN[i]) for i, d in enumerate(trade))
+
+
 def print_branch(branch, title):
 
     print(title)
@@ -432,20 +438,47 @@ def print_all_branches():
     branches = []
     all_branches(*INIT, 0, [], branches)
     print("\nДЕРЕВО ИСХОДОВ: ВСЕ 27 ПОЛНЫХ ВЕТВЕЙ")
-    print("№ | История | Управления по этапам | Состояния после этапов | P(ветви) | Wтерм | Вклад")
+    print("Рёбра дерева (для каждого узла соответствующего этапа):")
+    for stage, scenarios in enumerate(SCEN, 1):
+        for label, (prob, *rates) in zip(labels, scenarios):
+            multipliers = ", ".join(f"×{rate/100:.2f}" for rate in rates)
+            print(f"  Этап {stage}: {label}, p={prob:.2f}, (ЦБ1, ЦБ2, депозит): {multipliers}")
+    print("Б — благоприятная, Н — нейтральная, П — пессимистическая ситуация.")
+    print("Сделки — в пакетах (ЦБ1, ЦБ2, депозит): плюс — покупка, минус — продажа.")
+    print("№ | История | Управления по этапам | Состояния после этапов | P(ветви) | "
+          "Комиссии по этапам и всего | Wтерм | Чистый доход | Доходность | Вклад")
+    outcomes = []
     for number, branch in enumerate(branches, 1):
-        history, actions, states = [], [], []
+        history, actions, states, fees = [], [], [], []
         for step in branch:
             stage = step["stage"]
             history.append(labels[SCEN[stage].index(step["scen"])])
             actions.append(str(step["trade"]))
             states.append("(" + ";".join(f"{x/100:.2f}" for x in step["state_after"]) + ")")
+            fees.append(trade_commission(step["trade"]))
         probability = branch_probability(branch)
         terminal = branch_terminal(branch)
-        contribution = branch_contribution(branch)
+        income = terminal - INITIAL_TOTAL
+        outcomes.append((probability, terminal, income))
+        fee_text = "; ".join(f"{fee/100:.2f}" for fee in fees)
         print(f"{number:02d} | {''.join(history)} | U1={actions[0]}, U2={actions[1]}, U3={actions[2]} | "
               f"X1={states[0]}, X2={states[1]}, X3={states[2]} | "
-              f"{probability:.4f} | {terminal/100:.2f} | {contribution/100:.4f}")
+              f"{probability:.4f} | ({fee_text}); всего {sum(fees)/100:.2f} | "
+              f"{terminal/100:.2f} | {income/100:+.2f} | {income/INITIAL_TOTAL:+.2%} | "
+              f"{probability*terminal/100:.4f}")
+
+    expected_capital = sum(p * terminal for p, terminal, _ in outcomes)
+    expected_income = sum(p * income for p, _, income in outcomes)
+    loss_probability = sum(p for p, _, income in outcomes if income < 0)
+    incomes = [income for _, _, income in outcomes]
+    print("\nИТОГИ ПО ВСЕМ ВЕТВЯМ")
+    print(f"Сумма вероятностей: {sum(p for p, _, _ in outcomes):.6f}")
+    print(f"Ожидаемый конечный капитал: {expected_capital/100:.2f} д.е.")
+    print(f"Ожидаемый чистый доход: {expected_income/100:+.2f} д.е.")
+    print(f"Ожидаемая доходность: {expected_income/INITIAL_TOTAL:+.2%}")
+    print(f"Вероятность убытка: {loss_probability:.2%}")
+    print(f"Минимальный чистый доход: {min(incomes)/100:+.2f} д.е.")
+    print(f"Максимальный чистый доход: {max(incomes)/100:+.2f} д.е.")
 
 
 def print_full_strategy():
